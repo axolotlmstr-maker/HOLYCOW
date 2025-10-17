@@ -1,0 +1,35 @@
+#container{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    width: 200px;
+    height: 300px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#PokemonDatos{
+    display: flex;
+    align-content: center;
+}
+
+#PokemonDatos img{
+    border: 1px solid rgb(238, 229, 229);
+    padding: 10px;
+}
+
+#PokemonSprite{
+    display: flex;
+    width: fit-content;
+    height: fit-content;
+    justify-content: center;
+
+}
+
+#nombre{
+    display: flex;
+    text-align: left;
+}
